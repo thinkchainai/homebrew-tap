@@ -3,8 +3,8 @@ class Mcpbundles < Formula
 
   desc "CLI for connecting AI tools to MCP servers"
   homepage "https://pypi.org/project/mcpbundles/"
-  url "https://files.pythonhosted.org/packages/d4/bc/fb4aa3b39fb73649a7ffd3c18dcdeb02e89e97c8fb59f2390bb1ba2fd3b0/mcpbundles-1.5.114.tar.gz"
-  sha256 "36850b96ccea49c787d4213f4d7f0149bb624155187ef73b8f0c77c212d2940a"
+  url "https://files.pythonhosted.org/packages/de/95/86aa3cdb302ccca0d12441ff04b0725dfb51edba6bf00f18d194eae7d443/mcpbundles-1.5.116.tar.gz"
+  sha256 "100a4bfdc9b1caf97d7297447391d406b87301858ad1b057879f471c4b2cb184"
   license "MIT"
 
   depends_on "pkgconf" => :build
@@ -122,8 +122,8 @@ class Mcpbundles < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "requests" do
@@ -147,8 +147,8 @@ class Mcpbundles < Formula
   end
 
   resource "urllib3" do
-    url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
-    sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+    url "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz"
+    sha256 "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
   end
 
   resource "wcwidth" do
